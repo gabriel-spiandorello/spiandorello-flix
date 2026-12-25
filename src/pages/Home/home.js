@@ -12,7 +12,6 @@ function Home() {
     async function loadFilmes() {
       const response = await api.get("movie/now_playing", {
         params: {
-          api_key: "1b9f42640c34fdb63dbdfab9b7f0ce60",
           language: "en-US",
           page: 1,
         },

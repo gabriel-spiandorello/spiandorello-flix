@@ -16,7 +16,6 @@ function Movie() {
       await api
         .get(`/movie/${id}`, {
           params: {
-            api_key: "1b9f42640c34fdb63dbdfab9b7f0ce60",
             language: "en-US",
           },
         })

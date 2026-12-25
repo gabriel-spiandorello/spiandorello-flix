@@ -14,6 +14,7 @@ Setting up Spiandorello Flix on your local machine is straightforward:
 
 1. Clone the repository to your computer.
 2. In a terminal, navigate to the project directory and execute `npm install` to install the dependencies.
-3. After the installation, start the application by running `npm start`. It will automatically open in your default web browser, ready for you to explore.
+3. Copy `.env.example` to `.env.local` and set `REACT_APP_TMDB_API_KEY` to your own v3 API key, which is free in the [TMDB settings](https://www.themoviedb.org/settings/api).
+4. After the installation, start the application by running `npm start`. It will automatically open in your default web browser, ready for you to explore.
 
 Dive into the world of cinema with Spiandorello Flix and keep track of your must-watch movies with ease!
